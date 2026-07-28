@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+.idea/
+logs/cleaner.log
+logs/undo_log.json
+data/settings.json
